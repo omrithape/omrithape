@@ -37,10 +37,12 @@ I enjoy programming, solving problems, exploring Artificial Intelligence tools, 
 - Completed B10X AI course and received participation certificate.
 - Completed second-year programming lab work through CodeTantra.
 
-### 📫 Connect With Me
+## 📫 Connect With Me
 
-- GitHub: https://github.com/omrithape
+- GitHub: [@omrithape](https://github.com/omrithape)
 - LinkedIn: Coming Soon
+- Email: Coming Soon
+
 
 ---
 
